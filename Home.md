@@ -1,1 +1,1 @@
-Welcome to the thesauform wiki !
+Welcome to the thesauform wiki!
