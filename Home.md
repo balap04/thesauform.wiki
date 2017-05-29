@@ -1,1 +1,2 @@
-Welcome to the thesauform wiki!
+Welcome to the thesauform wiki
+In construction
